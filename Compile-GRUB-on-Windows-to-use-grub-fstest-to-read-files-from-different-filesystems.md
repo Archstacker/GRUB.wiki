@@ -16,5 +16,5 @@ grub-fstest.exe C:\dump ls /
 ```
 Or you can read from a raw partition (Remeber to `Run as administrator`):
 ```
-grub-fstest.exe \\.\GLOBALROOT\Device\Harddisk0\Partition1 ls /
+grub-fstest.exe \\.\GLOBALROOT\Device\Harddisk0\Partition1 cp /Windows/System32/cmd.exe cmd.exe
 ```
